@@ -1,13 +1,13 @@
 import type { Metadata, Viewport } from 'next'
 
 export const metadata: Metadata = {
-  title: { absolute: 'استوديو إبداعي رقمي | R2 - PLATFORM' },
+  title: { absolute: 'OFFSET — استوديو إبداعي رقمي' },
   description:
-    'استوديو R2 - PLATFORM للعلامات الطموحة: تصميم وتطوير المواقع، إبداعات إعلانية، وحضور رقمي مميز.',
+    'OFFSET استوديو إبداعي رقمي للعلامات الطموحة: تصميم وتطوير المواقع، إبداعات إعلانية، وحضور رقمي مميز.',
   openGraph: {
-    title: 'استوديو إبداعي رقمي | R2 - PLATFORM',
+    title: 'OFFSET — استوديو إبداعي رقمي',
     description: 'استوديو رقمي للعلامات الطموحة. لنبنِ حضورك.',
-    siteName: 'R2 - PLATFORM',
+    siteName: 'OFFSET',
     type: 'website',
     locale: 'ar_DZ',
   },
@@ -17,9 +17,9 @@ export const viewport: Viewport = {
   themeColor: '#f2efe8',
 }
 
-// ✏️ المحتوى قابل للتعديل من هنا — اسم رابط التواصل فقط.
-const email = 'hello@r2platform.com'
-const emailHref = `mailto:${email}?subject=${encodeURIComponent('مشروع جديد مع R2 PLATFORM')}`
+// ✏️ المحتوى قابل للتعديل من هنا — بدّل البريد المؤقت ببريد الاستوديو.
+const email = 'hello@offset.studio'
+const emailHref = `mailto:${email}?subject=${encodeURIComponent('مشروع جديد مع OFFSET')}`
 
 const services = [
   {
@@ -42,7 +42,7 @@ const audience = ['الشركات', 'الشركات الناشئة', 'رواد �
 
 const marquee = ['تصميم المواقع', 'الإبداع الإعلاني', 'الحضور الرقمي', 'علامات طموحة']
 
-export default function R2StudioPage() {
+export default function OffsetPage() {
   return (
     <div className="off" id="top" dir="rtl" lang="ar">
       <style>{`
@@ -118,7 +118,6 @@ export default function R2StudioPage() {
         }
         .off-header-in { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 76px; }
         .off-logo { display: inline-flex; align-items: center; gap: 0.5rem; font-family: var(--font-en); font-size: 1.02rem; font-weight: 600; letter-spacing: -0.02em; }
-        .off-logo-b { color: var(--signal-ink); }
         .off-logo-mark { width: 0.42rem; height: 0.42rem; background: var(--signal); display: inline-block; flex: none; }
         .off-nav { display: flex; align-items: center; gap: clamp(1.2rem, 2.4vw, 2.2rem); }
         .off-nav a {
@@ -185,12 +184,11 @@ export default function R2StudioPage() {
         .off-word {
           padding-top: clamp(1.1rem, 2.4vw, 2.1rem);
           font-family: var(--font-en);
-          font-size: clamp(2rem, 13vw, 12rem);
+          font-size: clamp(4.2rem, 25.5vw, 23rem);
           font-weight: 500;
-          line-height: 0.9;
-          letter-spacing: -0.04em;
+          line-height: 0.82;
+          letter-spacing: -0.06em;
           text-align: right;
-          white-space: nowrap;
           text-shadow: -0.018em 0.018em 0 var(--signal);
           transition: text-shadow 0.5s cubic-bezier(0.2, 0.7, 0.2, 1);
         }
@@ -319,7 +317,7 @@ export default function R2StudioPage() {
         .off-browser-bar span { margin-inline: auto; font-family: var(--font-en); font-size: 0.48rem; letter-spacing: 0.12em; color: rgb(247 244 237 / 0.55); }
         .off-browser-body { padding: 1.2rem 1.25rem 1.35rem; background: var(--cream); }
         .off-mock-kicker { display: block; font-size: 0.68rem; font-weight: 500; color: var(--muted); }
-        .off-mock-word { display: block; margin-top: 0.45rem; font-family: var(--font-en); font-size: 1.3rem; font-weight: 600; line-height: 0.9; letter-spacing: -0.04em; white-space: nowrap; }
+        .off-mock-word { display: block; margin-top: 0.45rem; font-family: var(--font-en); font-size: 2.5rem; font-weight: 600; line-height: 0.86; letter-spacing: -0.055em; }
         .off-mock-line { display: block; height: 1px; margin-top: 0.9rem; background: var(--line); }
         .off-mock-line.short { width: 62%; margin-top: 0.45rem; }
         .off-mock-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.4rem; margin-top: 1rem; }
@@ -402,7 +400,7 @@ export default function R2StudioPage() {
           padding-block: 0.35rem 0.45rem;
           border-bottom: 1px solid var(--ink);
           font-family: var(--font-en);
-          font-size: clamp(1.3rem, 2.6vw, 2.1rem);
+          font-size: clamp(1.1rem, 2.4vw, 2rem);
           font-weight: 500;
           letter-spacing: -0.02em;
           overflow-wrap: anywhere;
@@ -458,7 +456,7 @@ export default function R2StudioPage() {
           .off-header-cta { padding: 0.5rem 0.8rem; font-size: 0.8rem; }
           .off-hero { padding-top: 1.4rem; }
           .off-hero-top { font-size: 0.72rem; }
-          .off-word { font-size: clamp(1.7rem, 12vw, 4.5rem); }
+          .off-word { font-size: clamp(4.2rem, 24vw, 6rem); }
           .off-tagline { font-size: 2rem; }
           .off-actions { gap: 0.8rem 1rem; }
           .off-list { grid-template-columns: 1fr; }
@@ -477,8 +475,8 @@ export default function R2StudioPage() {
 
       <header className="off-header">
         <div className="off-shell off-header-in">
-          <a className="off-logo" href="#top" aria-label="R2 PLATFORM — الرئيسية">
-            <span lang="en" dir="ltr">R2 <span className="off-logo-b">PLATFORM</span></span>
+          <a className="off-logo" href="#top" aria-label="OFFSET — الرئيسية">
+            <span lang="en" dir="ltr">OFFSET</span>
             <span className="off-logo-mark" aria-hidden="true" />
           </a>
 
@@ -511,8 +509,8 @@ export default function R2StudioPage() {
             </div>
 
             <h1 className="off-word" id="off-title" lang="en" dir="ltr">
-              <span className="off-sr" lang="ar">R2 PLATFORM — استوديو إبداعي رقمي</span>
-              <span aria-hidden="true">R2 PLATFORM</span>
+              <span className="off-sr" lang="ar">OFFSET — استوديو إبداعي رقمي</span>
+              <span aria-hidden="true">OFFSET</span>
             </h1>
 
             <div className="off-hero-bottom">
@@ -532,7 +530,7 @@ export default function R2StudioPage() {
 
               <div className="off-hero-side off-enter" style={{ animationDelay: '0.14s' }}>
                 <p>
-                  <bdi>R2 PLATFORM</bdi> استوديو إبداعي رقمي يعمل مع العلامات الطموحة. نجمع تصميم المواقع
+                  <bdi>OFFSET</bdi> استوديو إبداعي رقمي يعمل مع العلامات الطموحة. نجمع تصميم المواقع
                   الاحترافي مع الإبداع الإعلاني، لنمنح نشاطك حضورًا واضحًا يصعب تجاهله.
                 </p>
                 <span className="off-hero-note">مواقع · إبداعات إعلانية · حضور رقمي</span>
@@ -591,11 +589,11 @@ export default function R2StudioPage() {
                     <i />
                     <i />
                     <i />
-                    <span>R2 PLATFORM</span>
+                    <span>offset.studio</span>
                   </div>
                   <div className="off-browser-body">
                     <span className="off-mock-kicker">استوديو إبداعي رقمي</span>
-                    <span className="off-mock-word">R2 PLATFORM</span>
+                    <span className="off-mock-word">OFFSET</span>
                     <span className="off-mock-line" />
                     <span className="off-mock-line short" />
                     <div className="off-mock-grid">
@@ -663,7 +661,7 @@ export default function R2StudioPage() {
 
             <div className="off-studio-grid off-reveal">
               <p className="off-studio-copy">
-                يجمع <bdi>R2 PLATFORM</bdi> بين تصميم المواقع والإبداع الإعلاني، لمساعدة العلامات على تقديم
+                يجمع <bdi>OFFSET</bdi> بين تصميم المواقع والإبداع الإعلاني، لمساعدة العلامات على تقديم
                 نفسها باحترافية والتميّز. الهدف بسيط: حضور رقمي يشبه علامتك، يخدم نشاطك، ويجعل الناس
                 يلتفتون مرة أخرى.
               </p>
@@ -695,10 +693,10 @@ export default function R2StudioPage() {
 
             <div className="off-contact-bottom off-reveal">
               <p className="off-contact-note">
-                لديك مشروع في ذهنك؟ لنصنع شيئًا استثنائيًا معًا. تواصل مع <bdi>R2 PLATFORM</bdi> لمناقشة
+                لديك مشروع في ذهنك؟ لنصنع شيئًا استثنائيًا معًا. تواصل مع <bdi>OFFSET</bdi> لمناقشة
                 مشروعك القادم.
               </p>
-              <a className="off-mail" href={emailHref} lang="en" aria-label="أرسل بريدًا إلى R2 PLATFORM">
+              <a className="off-mail" href={emailHref} lang="en" aria-label="أرسل بريدًا إلى OFFSET">
                 {email} <span aria-hidden="true">↖</span>
               </a>
             </div>
@@ -708,7 +706,7 @@ export default function R2StudioPage() {
 
       <footer className="off-footer">
         <div className="off-shell off-footer-in">
-          <span>© 2026 R2 - PLATFORM — جميع الحقوق محفوظة.</span>
+          <span>© 2026 OFFSET — جميع الحقوق محفوظة.</span>
           <span className="off-footer-note">استوديو رقمي للعلامات الطموحة.</span>
           <a href="#top">
             إلى الأعلى <span aria-hidden="true">↑</span>
