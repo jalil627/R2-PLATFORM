@@ -185,7 +185,7 @@ export default function R2StudioPage() {
         .off-word {
           padding-top: clamp(1.1rem, 2.4vw, 2.1rem);
           font-family: var(--font-en);
-          font-size: clamp(2.5rem, 14vw, 12rem);
+          font-size: clamp(2rem, 13vw, 12rem);
           font-weight: 500;
           line-height: 0.9;
           letter-spacing: -0.04em;
@@ -319,7 +319,7 @@ export default function R2StudioPage() {
         .off-browser-bar span { margin-inline: auto; font-family: var(--font-en); font-size: 0.48rem; letter-spacing: 0.12em; color: rgb(247 244 237 / 0.55); }
         .off-browser-body { padding: 1.2rem 1.25rem 1.35rem; background: var(--cream); }
         .off-mock-kicker { display: block; font-size: 0.68rem; font-weight: 500; color: var(--muted); }
-        .off-mock-word { display: block; margin-top: 0.45rem; font-family: var(--font-en); font-size: 1.75rem; font-weight: 600; line-height: 0.9; letter-spacing: -0.04em; white-space: nowrap; }
+        .off-mock-word { display: block; margin-top: 0.45rem; font-family: var(--font-en); font-size: 1.3rem; font-weight: 600; line-height: 0.9; letter-spacing: -0.04em; white-space: nowrap; }
         .off-mock-line { display: block; height: 1px; margin-top: 0.9rem; background: var(--line); }
         .off-mock-line.short { width: 62%; margin-top: 0.45rem; }
         .off-mock-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.4rem; margin-top: 1rem; }
@@ -458,7 +458,7 @@ export default function R2StudioPage() {
           .off-header-cta { padding: 0.5rem 0.8rem; font-size: 0.8rem; }
           .off-hero { padding-top: 1.4rem; }
           .off-hero-top { font-size: 0.72rem; }
-          .off-word { font-size: clamp(4.2rem, 24vw, 6rem); }
+          .off-word { font-size: clamp(1.7rem, 12vw, 4.5rem); }
           .off-tagline { font-size: 2rem; }
           .off-actions { gap: 0.8rem 1rem; }
           .off-list { grid-template-columns: 1fr; }
